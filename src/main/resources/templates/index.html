@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Rikkei Store - Flash Sale</title>
+</head>
+<body>
+    <h1>Flash Sale - iPhone 15</h1>
+    <form action="/buy" method="post">
+        <input type="hidden" name="productId" value="1" />
+        <label>Tên khách hàng:</label><br/>
+        <input type="text" name="customerName" required /><br/><br/>
+        <label>Số lượng:</label><br/>
+        <input type="number" name="quantity" value="1" min="1" required /><br/><br/>
+        <button type="submit">Mua ngay</button>
+    </form>
+</body>
+</html>
